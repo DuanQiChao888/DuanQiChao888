@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="192" height="228" viewBox="0 0 32 38" shape-rendering="crispEdges">
+  <title>传送珍珠 · 联系</title>
+  <path fill="#1e1e25" d="M0 0h32v38H0z"/>
+  <path fill="#67676e" d="M1 1h30v36H1z"/>
+  <path fill="#c7c8cb" d="M1 1h30v1H1zM1 2h1v34H1z"/>
+  <path fill="#8d8e97" d="M2 2h28v34H2z"/>
+  <path fill="#484952" d="M3 3h26v32H3z"/>
+  <path fill="#dddede" d="M3 34h26v1H3zM28 3h1v31h-1z"/>
+  <path fill="#61636b" d="M4 4h24v21H4z"/>
+  <path fill="#353741" d="M4 25h24v9H4z"/>
+  <g transform="translate(6 5)">
+  <path fill="#211b2b" d="M6 2h6v1h-6zM4 3h2v1h-2zM12 3h2v1h-2zM3 4h1v1h-1zM14 4h1v1h-1zM2 5h1v1h-1zM15 5h1v1h-1zM2 6h1v1h-1zM15 6h1v1h-1zM1 7h1v1h-1zM14 7h2v1h-2zM1 8h1v1h-1zM15 8h1v1h-1zM1 9h1v1h-1zM15 9h1v1h-1zM1 10h1v1h-1zM14 10h1v1h-1zM1 11h1v1h-1zM14 11h1v1h-1zM2 12h1v1h-1zM14 12h1v1h-1zM2 13h1v1h-1zM14 13h1v1h-1zM3 14h1v1h-1zM13 14h1v1h-1zM4 15h2v1h-2zM11 15h2v1h-2zM6 16h5v1h-5z"/>
+  <path fill="#086255" d="M6 3h2v1h-2zM11 3h1v1h-1zM4 4h1v1h-1zM12 4h1v1h-1zM3 5h1v1h-1zM9 5h2v1h-2zM14 5h1v1h-1zM7 6h6v1h-6zM14 6h1v1h-1zM2 7h1v1h-1zM6 7h2v1h-2zM12 7h2v1h-2zM2 8h1v1h-1zM5 8h2v1h-2zM8 8h3v1h-3zM13 8h2v1h-2zM4 9h2v1h-2zM12 9h1v1h-1zM14 9h1v1h-1zM2 10h1v1h-1zM4 10h1v1h-1zM10 10h1v1h-1zM13 10h1v1h-1zM2 11h3v1h-3zM9 11h2v1h-2zM12 11h2v1h-2zM3 12h2v1h-2zM10 12h3v1h-3zM3 13h3v1h-3zM9 13h3v1h-3zM4 14h3v1h-3zM6 15h4v1h-4z"/>
+  <path fill="#1da996" d="M8 3h2v1h-2zM5 4h1v1h-1zM9 4h3v1h-3zM13 4h1v1h-1zM4 5h1v1h-1zM11 5h2v1h-2zM5 7h1v1h-1zM3 8h2v1h-2zM11 8h1v1h-1zM2 9h2v1h-2zM11 9h1v1h-1zM3 10h1v1h-1zM7 10h1v1h-1zM11 10h1v1h-1zM7 11h1v1h-1zM13 12h1v1h-1zM13 13h1v1h-1zM7 14h3v1h-3zM12 14h1v1h-1zM10 15h1v1h-1z"/>
+  <path fill="#61f5bf" d="M10 3h1v1h-1zM6 4h1v1h-1zM8 4h1v1h-1zM7 5h2v1h-2zM13 5h1v1h-1zM3 6h1v1h-1zM6 6h1v1h-1zM13 6h1v1h-1zM3 7h2v1h-2zM9 9h2v1h-2zM8 10h1v1h-1zM12 13h1v1h-1zM10 14h2v1h-2z"/>
+  <path fill="#c1ffea" d="M7 4h1v1h-1zM5 5h2v1h-2zM4 6h2v1h-2zM9 10h1v1h-1z"/>
+  <path fill="#102442" d="M8 7h4v1h-4zM7 8h1v1h-1zM12 8h1v1h-1zM6 9h2v1h-2zM13 9h1v1h-1zM5 10h2v1h-2zM12 10h1v1h-1zM5 11h2v1h-2zM11 11h1v1h-1zM5 12h5v1h-5zM6 13h3v1h-3z"/>
+  <path fill="#2a536c" d="M8 9h1v1h-1zM8 11h1v1h-1z"/>
+  </g>
+  <text x="16" y="31.9" text-anchor="middle" font-size="6.75" font-weight="bold" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" fill="#fff">联系</text>
+</svg>

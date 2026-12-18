@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="192" height="228" viewBox="0 0 32 38" shape-rendering="crispEdges">
+  <title>红石火把 · 隐写</title>
+  <path fill="#1e1e25" d="M0 0h32v38H0z"/>
+  <path fill="#67676e" d="M1 1h30v36H1z"/>
+  <path fill="#c7c8cb" d="M1 1h30v1H1zM1 2h1v34H1z"/>
+  <path fill="#8d8e97" d="M2 2h28v34H2z"/>
+  <path fill="#484952" d="M3 3h26v32H3z"/>
+  <path fill="#dddede" d="M3 34h26v1H3zM28 3h1v31h-1z"/>
+  <path fill="#61636b" d="M4 4h24v21H4z"/>
+  <path fill="#353741" d="M4 25h24v9H4z"/>
+  <g transform="translate(6 5)">
+  <path fill="#ff5040" d="M14 1h1v1h-1zM9 3h3v1h-3zM8 4h1v1h-1zM12 4h1v1h-1zM3 5h1v1h-1zM7 5h1v1h-1zM12 5h1v1h-1zM7 6h1v1h-1zM11 6h1v1h-1zM15 8h1v1h-1z"/>
+  <path fill="#211b2b" d="M8 2h4v1h-4zM7 3h1v1h-1zM12 3h1v1h-1zM6 4h1v1h-1zM13 4h1v1h-1zM6 5h1v1h-1zM13 5h1v1h-1zM6 6h1v1h-1zM13 6h1v1h-1zM7 7h1v1h-1zM12 7h1v1h-1zM7 8h1v1h-1zM12 8h1v1h-1zM7 9h1v1h-1zM12 9h1v1h-1zM7 10h1v1h-1zM12 10h1v1h-1zM7 11h1v1h-1zM12 11h1v1h-1zM7 12h1v1h-1zM12 12h1v1h-1zM7 13h1v1h-1zM12 13h1v1h-1zM7 14h1v1h-1zM12 14h1v1h-1zM7 15h1v1h-1zM12 15h1v1h-1zM7 16h1v1h-1zM12 16h1v1h-1zM7 17h1v1h-1zM12 17h1v1h-1zM7 18h6v1h-6z"/>
+  <path fill="#ee202a" d="M8 3h1v1h-1zM7 4h1v1h-1zM16 4h1v1h-1zM12 6h1v1h-1zM8 7h3v1h-3zM3 8h1v1h-1zM9 8h1v1h-1z"/>
+  <path fill="#ffc12a" d="M9 4h1v1h-1zM11 5h1v1h-1zM8 6h3v1h-3zM10 9h1v1h-1zM8 10h1v1h-1zM9 11h1v1h-1zM8 12h1v1h-1zM9 13h1v1h-1zM8 14h1v1h-1zM9 15h1v1h-1z"/>
+  <path fill="#fff7de" d="M10 4h2v1h-2zM8 5h2v1h-2zM8 9h1v1h-1z"/>
+  <path fill="#fff" d="M10 5h1v1h-1z"/>
+  <path fill="#861527" d="M11 7h1v1h-1zM8 8h1v1h-1zM10 8h2v1h-2zM11 12h1v1h-1zM11 14h1v1h-1zM11 16h1v1h-1zM10 17h2v1h-2z"/>
+  <path fill="#ffe296" d="M9 9h1v1h-1zM9 10h1v1h-1z"/>
+  <path fill="#8a451d" d="M11 9h1v1h-1zM11 10h1v1h-1zM11 11h1v1h-1zM10 12h1v1h-1zM11 13h1v1h-1zM10 14h1v1h-1zM11 15h1v1h-1zM9 16h2v1h-2zM8 17h2v1h-2z"/>
+  <path fill="#df761e" d="M10 10h1v1h-1zM8 11h1v1h-1zM10 11h1v1h-1zM9 12h1v1h-1zM8 13h1v1h-1zM10 13h1v1h-1zM9 14h1v1h-1zM8 15h1v1h-1zM10 15h1v1h-1zM8 16h1v1h-1z"/>
+  </g>
+  <text x="16" y="31.9" text-anchor="middle" font-size="6.75" font-weight="bold" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" fill="#fff">隐写</text>
+</svg>

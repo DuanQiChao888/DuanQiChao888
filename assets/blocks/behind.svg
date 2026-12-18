@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 76" width="768" height="304">
+  <title>从背面看，两种结构分别有七块和十块。右侧多出的三块钻石矿从正面完全看不见。</title>
+  <defs>
+    <g id="earth">
+      <path fill="#985334" d="M0 0h16v16H0z"/>
+      <path fill="#733d30" d="M0 2h3v3H0zM6 1h2v2H6zM3 8h3v2H3zM11 5h5v2h-5zM9 11h3v3H9zM0 14h4v2H0zM14 13h2v3h-2z"/>
+      <path fill="#ca8250" d="M3 1h3v2H3zM9 3h2v2H9zM12 8h3v2h-3zM1 11h2v2H1zM6 12h2v3H6zM7 6h2v2H7z"/>
+      <path fill="#99918a" d="M3 6h2v1H3zM6 10h1v1H6zM12 12h2v1h-2z"/>
+      <path fill="none" stroke="#462a28" stroke-width=".7" d="M0 0h16v16H0z"/>
+    </g>
+    <g id="turf">
+      <use href="#earth"/>
+      <path fill="#39671f" d="M0 0h16v5h-2v2h-2V5h-2V4H8v2H6v2H4V5H0z"/>
+      <path fill="#70b02c" d="M0 0h16v4h-3v1h-1V3H7v2H5v1H4V4H0z"/>
+      <path fill="#afdf43" d="M0 0h16v1H0zM1 1h3v1H1zM9 1h2v2H9zM5 3h1v1H5zM14 2h2v1h-2z"/>
+    </g>
+    <g id="ore">
+      <path fill="#596278" d="M0 0h16v16H0z"/>
+      <path fill="#384058" d="M0 3h6v6H0zM8 0h7v6H8zM7 10h6v5H7z"/>
+      <path fill="#069cbb" d="M1 3h5v5H1zM9 1h5v4H9zM8 10h4v4H8zM3 12h2v2H3zM13 7h3v2h-3z"/>
+      <path fill="#6cf8fe" d="M1 3h4v2H1zM1 5h2v2H1zM9 1h4v2H9zM8 10h3v3H8zM3 12h2v1H3zM13 7h2v2h-2z"/>
+      <path fill="none" stroke="#26334b" stroke-width=".8" d="M0 0h16v16H0z"/>
+    </g>
+    <g id="shade">
+      <path fill="#190f33" fill-opacity=".26" d="M16 0l16 -8v16l-16 8z"/>
+      <path fill="none" stroke="#1d152c" stroke-opacity=".65" stroke-width=".8" d="M0 -8l16 -8 16 8v16l-16 8L0 8zM0 -8l16 8 16 -8M16 0v16"/>
+    </g>
+    <g id="top">
+      <path fill="#8aca37" d="M0 0h16v16H0z"/>
+      <path fill="#639a2a" d="M2 3h3v3H2zM8 5h3v3H8zM10 11h4v2h-4zM2 11h2v3H2z"/>
+      <path fill="#bded58" d="M6 1h4v2H6zM12 6h2v3h-2zM5 9h3v2H5zM6 14h3v2H6z"/>
+    </g>
+    <g id="earthBlock">
+      <use href="#earth" transform="matrix(1 -.5 1 .5 0 -8)"/>
+      <use href="#earth" transform="matrix(1 .5 0 1 0 -8)"/>
+      <use href="#earth" transform="matrix(1 -.5 0 1 16 0)"/>
+      <use href="#shade"/>
+    </g>
+    <g id="turfBlock">
+      <use href="#top" transform="matrix(1 -.5 1 .5 0 -8)"/>
+      <use href="#turf" transform="matrix(1 .5 0 1 0 -8)"/>
+      <use href="#turf" transform="matrix(1 -.5 0 1 16 0)"/>
+      <use href="#shade"/>
+    </g>
+    <g id="oreBlock">
+      <use href="#ore" transform="matrix(1 -.5 1 .5 0 -8)"/>
+      <use href="#ore" transform="matrix(1 .5 0 1 0 -8)"/>
+      <use href="#ore" transform="matrix(1 -.5 0 1 16 0)"/>
+      <use href="#shade"/>
+    </g>
+    <g id="seven">
+      <use href="#turfBlock" x="48" y="34"/>
+      <use href="#earthBlock" x="32" y="42"/>
+      <use href="#turfBlock" x="32" y="26"/>
+      <use href="#earthBlock" x="16" y="50"/>
+      <use href="#earthBlock" x="16" y="34"/>
+      <use href="#turfBlock" x="16" y="18"/>
+      <use href="#turfBlock" x="0" y="58"/>
+    </g>
+  </defs>
+  <use href="#seven" x="8"/>
+  <use href="#seven" x="104"/>
+  <g transform="translate(104)">
+    <use href="#oreBlock" x="48" y="50"/>
+    <use href="#oreBlock" x="32" y="58"/>
+    <use href="#oreBlock" x="32" y="42"/>
+  </g>
+</svg>
