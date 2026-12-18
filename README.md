@@ -1,48 +1,65 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/valley-night.webp">
-  <img src="./assets/valley-day.webp" width="100%" alt="夏日山谷：湖边的相机，远处的农田与水车小屋">
-</picture>
+<a href="https://duanqichao888.github.io/" title="打开段启超的个人主页">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/overworld-night.webp">
+    <img src="./assets/overworld-day.webp" width="100%" alt="Qichao Duan · 方块山谷与观测站，点击打开个人主页">
+  </picture>
+</a>
+<picture><img src="./assets/status.svg" width="100%" alt=""></picture>
 
 <p align="center">
-  <a href="https://duanqichao888.github.io/"><img src="./assets/home.svg" width="22%" alt="Home · 个人主页" title="个人主页"></a>
-  <a href="#user-content-work"><img src="./assets/work.svg" width="22%" alt="Work · 研究项目" title="研究项目"></a>
-  <a href="#user-content-about"><img src="./assets/about.svg" width="22%" alt="About · 教育与经历" title="教育与经历"></a>
-  <a href="#user-content-mail"><img src="./assets/mail.svg" width="22%" alt="Mail · 联系方式" title="联系方式"></a>
+  <strong><a href="https://duanqichao888.github.io/">打开主页 ↗</a> ·
+  <a href="#user-content-work">项目 ↓</a> ·
+  <a href="#user-content-about">经历 ↓</a> ·
+  <a href="#user-content-mail">邮箱 ↓</a></strong>
 </p>
 
 ### 👋 段启超 · Qichao Duan ✨
 
-I'm a master's student at the **University of Science and Technology of China (USTC)**. I work on computer vision, with a particular interest in 3D reconstruction from a single image.
+我在中国科学技术大学攻读电子信息硕士，研究计算机视觉。最近在做单图三维重建：从一张图里，哪些结构能直接看出来，哪些只能靠模型推测？
 
-只看上面这幅图，能确定小屋背面有几扇窗吗？我关心的是，单图三维重建中哪些细节有图像依据，哪些来自模型学到的先验。
+I'm a master's student at **USTC**. I study what a single image can tell us about the shape of a 3D object.
 
 <a id="work"></a>
 
-## 🔬 研究项目 · Selected Work
+<picture><img src="./assets/mineshaft.webp" width="100%" alt="Projects · 研究项目"></picture>
 
-**[单图三维建模 · Single-view Geometry](https://github.com/DuanQiChao888/single-view-3d-geometry)**<br>用[两个外轮廓相同的圆柱](https://github.com/DuanQiChao888/single-view-3d-geometry/tree/main/geometry)展示轮廓无法区分的内部结构，再用扫描模型分别评估可见面的深度和完整物体的形状。
+### 🔬 单图三维建模 · Single-view 3D
 
-**[图像隐写检测 · CoTraceNet-Hier](https://github.com/DuanQiChao888/CoTraceNet)**<br>从图像残差中提取共现特征，比较检测器在不同隐写算法之间的泛化能力。附消融实验与 ShuffleBANet 复现。
+两个圆柱从侧面看轮廓完全相同，其中一个底部却有盲孔。我用这组对照说明轮廓的局限，再用扫描模型评估可见面的深度和完整物体的形状。
 
-**[交通标志检测 · YOLOv8](https://doi.org/10.1109/CISAT66811.2025.11181953)**<br>针对复杂背景中的小型交通标志，在 YOLOv8 中引入 MBCA 和 C2f AKConv 模块。<br>**Qichao Duan**, Pengju Han · CISAT 2025 · pp. 794–798
+**[查看代码 ↗](https://github.com/DuanQiChao888/single-view-3d-geometry)** · [查看圆柱对照实验 ↗](https://github.com/DuanQiChao888/single-view-3d-geometry/tree/main/geometry)
+
+### 图像隐写检测 · CoTraceNet-Hier
+
+从图像残差中提取共现特征，检验检测器在更换隐写算法后能否识别隐藏信息。仓库包含消融实验和 ShuffleBANet 的独立复现。
+
+**[查看代码 ↗](https://github.com/DuanQiChao888/CoTraceNet)** · [查看训练与消融实验 ↗](https://github.com/DuanQiChao888/CoTraceNet/tree/main/experiments/feature_depth)
+
+### 交通标志检测 · YOLOv8
+
+针对复杂背景中的小型交通标志，在 YOLOv8 中引入 MBCA 和 C2f AKConv 模块。<br>**Qichao Duan**, Pengju Han · CISAT 2025 · pp. 794–798
+
+**[阅读论文 ↗](https://doi.org/10.1109/CISAT66811.2025.11181953)**
 
 <details>
-<summary>早期项目 · Earlier work</summary>
+<summary><picture><img src="./assets/chest.svg" width="30" height="25" align="absmiddle" alt=""></picture> <strong>点击开箱</strong> · 查看 2 个早期项目</summary>
 
-- [CIFAR-10 图像分类](https://github.com/DuanQiChao888/kaggle-CIFAR-10-Object-Recognition-in-Images) · 用 Transformer 融合两路 ResNet34 提取的图像特征。
-- [本科毕业设计 · 聚类分析](https://github.com/DuanQiChao888/Application-of-Cluster-Analysis-to-the-Evaluation-of-College-Students-Comprehensive-Quality) · 跟踪学生在三个学年中的分组变化，用重采样检验聚类稳定性。
+- **CIFAR-10 图像分类** · 用 Transformer 融合两路 ResNet34 提取的图像特征。[查看代码 ↗](https://github.com/DuanQiChao888/kaggle-CIFAR-10-Object-Recognition-in-Images)
+- **本科毕业设计 · 聚类分析** · 跟踪学生在三个学年中的分组变化，用重采样检验聚类稳定性。[查看代码 ↗](https://github.com/DuanQiChao888/Application-of-Cluster-Analysis-to-the-Evaluation-of-College-Students-Comprehensive-Quality)
 
 </details>
 
 <a id="about"></a>
 
-## 🎓 教育经历 · Education
+<picture><img src="./assets/library.webp" width="100%" alt="About Me · 教育经历与社会服务"></picture>
+
+### 🎓 教育经历 · Education
 
 **University of Science and Technology of China (USTC)**<br>M.S. student in Electronic Information · 2026 to present
 
 **Huazhong Agricultural University (HZAU)**<br>B.S. in Information and Computational Science · 2022 to 2026
 
-### 🏅 荣誉 · Honors
+### 🏅 成就解锁 · Honors
 
 - 🌟 华中农业大学优秀毕业生
 - 🌟 华中农业大学本科毕业论文创新奖、本科毕业优秀论文
@@ -59,7 +76,10 @@ I'm a master's student at the **University of Science and Technology of China (U
 
 <a id="mail"></a>
 
-## 📫 联系方式 · Contact
+<picture><img src="./assets/portal.webp" width="100%" alt="Contact · 联系方式"></picture>
 
-🌐 [个人主页 · Website](https://duanqichao888.github.io/)<br>
-**University:** qcDuan [at] mail.ustc.edu.cn<br>**Personal:** duanqichao888 [at] gmail.com
+### 📫 联系方式 · Contact
+
+**校内邮箱**　qcDuan [at] mail.ustc.edu.cn<br>**个人邮箱**　duanqichao888 [at] gmail.com
+
+🌐 **[打开个人主页 ↗](https://duanqichao888.github.io/)** · [返回顶部 ↑](#top)
