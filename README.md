@@ -88,7 +88,7 @@ I'm a master's student at **USTC**. I study what a single image can tell us abou
 
 <h3><picture><img src="./assets/items/book.svg" width="32" align="absmiddle" alt="🎓"></picture> 教育经历 · Education</h3>
 
-**University of Science and Technology of China (USTC)**<br>M.S. student in Electronic Information · 2026 to present
+**University of Science and Technology of China (USTC)** · 保研（预推免）<br>M.S. student in Electronic Information · 2026 to present
 
 **Huazhong Agricultural University (HZAU)**<br>B.S. in Information and Computational Science · 2022 to 2026
 
